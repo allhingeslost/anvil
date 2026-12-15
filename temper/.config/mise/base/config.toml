@@ -38,7 +38,7 @@ lazysql = "latest"
 lnav = "latest"
 neovim = "latest"
 node = "lts"
-opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
+opencode = "latest"
 ouch = "latest"
 pitchfork = "latest"
 posting = { version = "latest", prerelease = true }

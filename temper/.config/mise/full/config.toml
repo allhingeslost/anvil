@@ -40,7 +40,7 @@ lnav = "latest"
 neovim = "latest"
 node = "lts"
 odin = "latest"
-opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
+opencode = "latest"
 ouch = "latest"
 pitchfork = "latest"
 posting = { version = "latest", prerelease = true }
