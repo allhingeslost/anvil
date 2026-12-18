@@ -1,0 +1,4 @@
+[cleaners.go]
+description = "Clean Go build, test, and module caches"
+requires = "go"
+cmd = "go clean -cache -testcache -modcache"
