@@ -1,8 +1,8 @@
-# Anvil Devtainer
+# Devtainer
 
 A Dev Environment in a box, preloaded with all your scratch pad tooling. No setup required just open it and start building.
 
-Anvil comes ready to use with:
+Devtainer comes ready to use with:
 
 - **Mise** - a curated set of runtimes and developer tools installed and managed with mise, so a scratch pad of tools to hit the ground running. Also you can have your own project level `mise.toml` to define your own tools.
 
