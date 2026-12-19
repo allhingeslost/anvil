@@ -1,3 +1,6 @@
+[settings]
+erlang.compile = false
+
 [tool_alias]
 gh-dash = "github:dlvhdr/gh-dash"
 kondo = "github:tbillington/kondo"
