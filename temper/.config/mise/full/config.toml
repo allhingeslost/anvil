@@ -1,5 +1,5 @@
 [settings]
-erlang.compile = false
+erlang.compile = true
 
 [tool_alias]
 gh-dash = "github:dlvhdr/gh-dash"
