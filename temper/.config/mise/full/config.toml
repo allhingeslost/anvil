@@ -1,5 +1,6 @@
 [settings]
-erlang.compile = true
+erlang.compile = false
+erlang.precompiled_os = "ubuntu-26.04"
 
 [tool_alias]
 gh-dash = "github:dlvhdr/gh-dash"
